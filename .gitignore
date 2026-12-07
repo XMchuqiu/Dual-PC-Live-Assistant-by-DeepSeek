@@ -1,0 +1,28 @@
+# 运行时产物
+bin/
+player/
+rec/
+logs/
+录制/
+
+# 本地配置（含本机绝对路径）
+settings.ini
+monitor.ini
+push_url.txt
+push_target.txt
+
+# 备份与截图
+*.bak
+*.png
+*.jpg
+*.flv
+
+# 编译中间产物
+*.pdb
+*.obj
+*.user
+
+# 系统
+Thumbs.db
+desktop.ini
+.publish/
